@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>회원가입 | 지상근</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="wrap"><h1>지상근 프로필</h1><nav><a href="index.html">자기소개</a><a href="photo.html">사진</a><a href="interest.html">관심사</a><a href="dept.html">학과소개</a><a href="signup.html" class="active">회원가입</a><a href="career.html">하는 일/경력</a><a href="link.html">학교 홈페이지</a></nav></div></header>
+<main>
+<section class="card"><h2>회원가입</h2>
+<form id="signupForm" novalidate>
+<label for="name">이름</label>
+<input type="text" id="name" placeholder="이름 입력">
+
+<label for="email">이메일</label>
+<input type="email" id="email" placeholder="example@email.com">
+
+<label for="pw">비밀번호 (6자 이상)</label>
+<input type="password" id="pw">
+
+<label for="pw2">비밀번호 확인</label>
+<input type="password" id="pw2">
+<div class="err-text" id="pwErr"></div>
+
+<label>성별 (라디오 버튼)</label>
+<label class="opt"><input type="radio" name="gender" value="남성"> 남성</label>
+<label class="opt"><input type="radio" name="gender" value="여성"> 여성</label>
+<label class="opt"><input type="radio" name="gender" value="기타"> 기타</label>
+<div id="genderMsg" style="font-size:.85rem;color:#666"></div>
+
+<label for="grade">학년 (선택 상자)</label>
+<select id="grade">
+<option value="">선택하세요</option>
+<option>1학년</option><option>2학년</option><option selected>3학년</option><option>4학년</option>
+</select>
+<div id="gradeMsg" style="font-size:.85rem;color:#666"></div>
+
+<label>관심사 (체크박스)</label>
+<label class="opt"><input type="checkbox" name="interest" value="러닝"> 러닝</label>
+<label class="opt"><input type="checkbox" name="interest" value="액티비티"> 액티비티</label>
+<label class="opt"><input type="checkbox" name="interest" value="외식업"> 외식업</label>
+<div id="interestMsg" style="font-size:.85rem;color:#666"></div>
+
+<label for="intro">한 줄 소개 (텍스트 영역)</label>
+<textarea id="intro" rows="3" maxlength="100" placeholder="자기소개를 입력하세요"></textarea>
+<div id="introCount" style="font-size:.85rem;color:#666">0 / 100자</div>
+
+<label class="opt" style="margin-top:14px"><input type="checkbox" id="agree"> 개인정보 수집·이용에 동의합니다.</label>
+
+<button type="submit" class="btn">가입하기</button>
+<div id="formMsg" class="msg"></div>
+</form></section>
+</main>
+<footer>© 2026 지상근 · 2402009 · 한성대학교 호텔외식경영학과 3학년</footer>
+<button id="topBtn" title="맨 위로">▲</button>
+<script src="script.js"></script>
+</body></html>
